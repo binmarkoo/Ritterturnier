@@ -1,0 +1,124 @@
+﻿<Window x:Class="Ritterturnier_GUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Ritterturnier_GUI"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="920" Width="1280"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize">
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="https://wallpapercave.com/wp/wp3688959.jpg" Stretch="Fill"/>
+        </Grid.Background>
+
+        <Label Content="Ritterturnier - Marko" HorizontalAlignment="Center" Margin="0,10,0,0" VerticalAlignment="Top" FontSize="64" Background="#00000000" Foreground="#FF121212"/>
+        <Label Content="Name:" HorizontalAlignment="Left" Margin="69,142,0,0" VerticalAlignment="Top" FontSize="30"/>
+        <Label Content="Telefonnummer:" HorizontalAlignment="Left" Margin="69,226,0,0" VerticalAlignment="Top" FontSize="30"/>
+        <Label Content="Rufname:" HorizontalAlignment="Left" Margin="69,310,0,0" VerticalAlignment="Top" FontSize="30"/>
+        <Label Content="Waffe:" HorizontalAlignment="Left" Margin="69,394,0,0" VerticalAlignment="Top" FontSize="30"/>
+        <Label Name="KnappeNameLabel" Content="Name:" HorizontalAlignment="Left" Margin="69, 562, 0, 0" VerticalAlignment="Top" FontSize="30" IsEnabled="False"/>
+        <Label Name="KnappePhoneLabel" Content="Telefonnummer:" HorizontalAlignment="Left" Margin="69, 646, 0, 0" VerticalAlignment="Top" FontSize="30" IsEnabled="False"/>
+        <Label Name="KnappeGradLabel" Content="Ausbildungsgrad:" HorizontalAlignment="Left" Margin="69, 730, 0, 0" VerticalAlignment="Top" FontSize="30" IsEnabled="False"/>
+
+        <TextBox Name="NameInput"  HorizontalAlignment="Left" Margin="331,150,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="249" FontSize="30">
+            <TextBox.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="10" />
+                </Style>
+            </TextBox.Resources>
+        </TextBox>
+
+        <TextBox Name="TelefonnummerInput" HorizontalAlignment="Left" Margin="331,234,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="249" FontSize="30">
+            <TextBox.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="10" />
+                </Style>
+            </TextBox.Resources>
+        </TextBox>
+
+        <TextBox Name="RufnameInput" HorizontalAlignment="Left" Margin="331,318,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="249" FontSize="30">
+            <TextBox.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="10" />
+                </Style>
+            </TextBox.Resources>
+        </TextBox>
+
+        <TextBox Name="WaffeInput" HorizontalAlignment="Left" Margin="331,398,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="249" FontSize="30">
+            <TextBox.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="10" />
+                </Style>
+            </TextBox.Resources>
+        </TextBox>
+
+        <ComboBox Name="Waffenart" HorizontalAlignment="Left" Margin="189,398,0,0" VerticalAlignment="Top" Width="124" FontSize="27" SelectedIndex="0" BorderBrush="White">
+            <ComboBox.Background>
+                <LinearGradientBrush EndPoint="0,1">
+                    <GradientStop Color="#FFF0F0F0"/>
+                    <GradientStop Color="White" Offset="1"/>
+                </LinearGradientBrush>
+            </ComboBox.Background>
+            <ComboBoxItem Content="Keule" Tag="0"/>
+            <ComboBoxItem Content="Lanze" Tag="1"/>
+            <ComboBoxItem Content="Schwert" Tag="2"/>
+        </ComboBox>
+
+        <CheckBox Name="KnappeCheckBox" Content="Knappe" HorizontalAlignment="Left" Margin="331,484,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" Unchecked="CheckBox_Unchecked">
+            <CheckBox.LayoutTransform>
+                <ScaleTransform ScaleX="2.5" ScaleY="2.5"/>
+            </CheckBox.LayoutTransform>
+        </CheckBox>
+
+        <TextBox Name="KnappeNameInput" HorizontalAlignment="Left" Margin="331,568,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="249" FontSize="30" IsEnabled="False">
+            <TextBox.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="10" />
+                </Style>
+            </TextBox.Resources>
+        </TextBox>
+
+        <TextBox Name="KnappePhoneInput"  HorizontalAlignment="Left" Margin="331,652,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="249" FontSize="30" IsEnabled="False">
+            <TextBox.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="10" />
+                </Style>
+            </TextBox.Resources>
+        </TextBox>
+
+        <Slider Name="KnappeSlider" HorizontalAlignment="Left" Margin="331,737,0,0" VerticalAlignment="Top" Width="120" IsEnabled="False">
+            <Slider.LayoutTransform>
+                <ScaleTransform ScaleX="2" ScaleY="2"/>
+            </Slider.LayoutTransform>
+        </Slider>
+
+        <Button Content="Submit" HorizontalAlignment="Left" Margin="245,816,0,0" VerticalAlignment="Top" FontSize="40" Cursor="Hand" Width="136" BorderBrush="White" Background="White" Click="Button_Click">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="10" />
+                </Style>
+            </Button.Resources>
+        </Button>
+
+        <ScrollViewer Cursor="" Margin="673,142,43,100" Grid.RowSpan="2" Background="#19000000">
+            <TextBlock x:Name="ResultTextBlock" TextWrapping="Wrap" Text="" Height="auto" Width="420" FontSize="20"/>
+        </ScrollViewer>
+        <Button Content="Save" HorizontalAlignment="Left" Margin="800,816,0,0" VerticalAlignment="Top" FontSize="40" Cursor="Hand" Width="136" BorderBrush="White" Background="White" Click="Save_File">
+            <Button.Resources>
+                <Style TargetType="{x:Type Border}">
+                    <Setter Property="CornerRadius" Value="10" />
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Button Content="Load" HorizontalAlignment="Left" Margin="955,816,0,0" VerticalAlignment="Top" FontSize="40" Cursor="Hand" Width="136" BorderBrush="White" Background="White" Click="Load_File">
+            <Button.Resources>
+                <Style TargetType="{x:Type Border}">
+                    <Setter Property="CornerRadius" Value="10" />
+                </Style>
+            </Button.Resources>
+        </Button>
+
+    </Grid>
+</Window>

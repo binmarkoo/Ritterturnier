@@ -1,0 +1,3 @@
+[{"ID":1,"Name":"Marko","Telefonnummer":"06606299056","Rufname":"Kroate","Waffe":{"Bezeichnung":"Bonesplitter","Type":"S"},"Knappe":null},
+{"ID":2,"Name":"Leon","Telefonnummer":"06304238705","Rufname":"der Kleine","Waffe":{"Bezeichnung":"Hammer","Type":"K"},"Knappe":null},
+{"ID":3,"Name":"Eric","Telefonnummer":"06503245894","Rufname":"der Deutsche","Waffe":{"Bezeichnung":"Exkalibur","Type":"K"},"Knappe":null}]
